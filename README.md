@@ -52,3 +52,17 @@ The UI design follows modern Material Design 3 principles with responsive layout
 <img src="https://github.com/user-attachments/assets/069c4dcd-25a7-42b3-94ff-f246418a5534" width="250"/>
 <img src="https://github.com/user-attachments/assets/e888991f-f829-43ea-8212-2162985f25aa" width="250"/>
 
+
+## Running the app
+
+API keys are not stored in the repo. Pass them at run time:
+
+```bash
+flutter run \
+  --dart-define=STRIPE_SECRET_KEY=sk_test_xxx \
+  --dart-define=STRIPE_PUBLISHABLE_KEY=pk_test_xxx \
+  --dart-define=PAYPAL_CLIENT_ID=xxx \
+  --dart-define=PAYPAL_SECRET_KEY=xxx
+```
+
+> Note: this is a demo. In a real app, the Stripe and PayPal secret keys belong on a backend, not in the client.
